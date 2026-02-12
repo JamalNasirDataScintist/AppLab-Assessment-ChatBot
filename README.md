@@ -2,8 +2,7 @@
 
 > **AppLab AI/ML Engineer Assessment**  
 > Built by Jamal with ♥  
-> Deadline: 15/02/2026  
-> Contact: Khurram.r@applab.qa
+
 
 **Powered by Groq AI** — Lightning-fast LLM inference using llama-3.3-70b-versatile
 
@@ -11,16 +10,16 @@
 
 ## ✨ Features
 
-✅ **PDF Upload & Processing** — Drag-and-drop or click to upload  
-✅ **Groq AI Integration** — Ultra-fast responses using llama-3.3-70b-versatile  
-✅ **RAG Architecture** — Retrieval Augmented Generation for accurate answers  
-✅ **Semantic Search** — Sentence transformers with cosine similarity  
-✅ **Multi-Document Support** — Upload and query multiple PDFs  
-✅ **Source Attribution** — See which document section answered your question  
-✅ **Confidence Scoring** — High/Medium/Low confidence indicators  
-✅ **Futuristic UI** — Stunning dark theme with animated elements  
-✅ **Docker Ready** — One-command deployment  
-✅ **Production Grade** — Error handling, logging, health checks
+ **PDF Upload & Processing** — Drag-and-drop or click to upload  
+ **Groq AI Integration** — Ultra-fast responses using llama-3.3-70b-versatile  
+ **RAG Architecture** — Retrieval Augmented Generation for accurate answers  
+ **Semantic Search** — Sentence transformers with cosine similarity  
+ **Multi-Document Support** — Upload and query multiple PDFs  
+ **Source Attribution** — See which document section answered your question  
+ **Confidence Scoring** — High/Medium/Low confidence indicators  
+ **Futuristic UI** — Stunning dark theme with animated elements  
+ **Docker Ready** — One-command deployment  
+ **Production Grade** — Error handling, logging, health checks
 
 ---
 
@@ -278,12 +277,12 @@ curl http://localhost:5000/api/health
 
 ## 🔒 Security Features
 
-- ✅ File type validation (PDF only)
-- ✅ 32MB file size limit
-- ✅ Secure filename handling
-- ✅ API key in environment variables
-- ✅ CORS configured
-- ✅ Input validation and sanitization
+-  File type validation (PDF only)
+-  32MB file size limit
+-  Secure filename handling
+-  API key in environment variables
+-  CORS configured
+-  Input validation and sanitization
 
 ---
 
